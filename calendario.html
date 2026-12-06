@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendário Festivo • Ilé Àṣẹ Ọba Òkè Aró</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top, #0f294a 0%, #050a14 55%, #000000 100%);
+            min-height: 100vh;
+            color: #ffffff;
+        }
+        .glass-card {
+            background: rgba(10, 18, 32, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(59, 130, 246, 0.28);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85), 0 0 25px rgba(37, 99, 235, 0.15);
+        }
+        .evento-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            transition: all 0.25s ease;
+        }
+        .evento-card:hover {
+            background: rgba(37, 99, 235, 0.18);
+            border-color: rgba(96, 165, 250, 0.5);
+        }
+        .btn-voltar {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            transition: all 0.25s ease;
+        }
+        .btn-voltar:hover {
+            background: rgba(37, 99, 235, 0.25);
+            border-color: rgba(96, 165, 250, 0.6);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center p-4">
+
+    <main class="glass-card w-full max-w-md rounded-3xl p-7 text-center relative overflow-hidden">
+        <!-- Brilho decorativo azul no topo -->
+        <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-64 h-64 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <!-- Brasão / Imagem da Casa -->
+        <div class="relative w-24 h-24 mx-auto mb-4 rounded-full p-1 bg-gradient-to-tr from-blue-600 via-blue-400 to-white shadow-lg shadow-blue-950/80">
+            <img src="image01.png" alt="Ilé Àṣẹ Ọba Òkè Aró" class="w-full h-full object-cover rounded-full bg-black">
+        </div>
+
+        <h1 class="text-2xl font-bold tracking-tight text-white mb-1">Calendário Festivo</h1>
+        <p class="text-sm text-blue-300/90 font-medium mb-6">Ilé Àṣẹ Ọba Òkè Aró</p>
+
+        <!-- Lista de Datas Festivas -->
+        <div class="space-y-3 text-left mb-7">
+
+            <!-- Item 1 -->
+            <div class="evento-card flex items-center gap-4 p-4 rounded-2xl">
+                <div class="w-14 h-14 rounded-xl bg-blue-600/25 border border-blue-400/35 flex flex-col items-center justify-center shrink-0">
+                    <span class="text-base font-bold text-white leading-none">20</span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-300 mt-1">JAN</span>
+                </div>
+                <div>
+                    <span class="block font-semibold text-white text-sm">Festa de Ọ̀ṣọ́ọ̀sì</span>
+                    <span class="block text-xs text-gray-400 mt-0.5">Abertura do ciclo anual • 19h00</span>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="evento-card flex items-center gap-4 p-4 rounded-2xl">
+                <div class="w-14 h-14 rounded-xl bg-blue-600/25 border border-blue-400/35 flex flex-col items-center justify-center shrink-0">
+                    <span class="text-base font-bold text-white leading-none">23</span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-300 mt-1">ABR</span>
+                </div>
+                <div>
+                    <span class="block font-semibold text-white text-sm">Festa de Ògún</span>
+                    <span class="block text-xs text-gray-400 mt-0.5">Celebração tradicional • 19h00</span>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="evento-card flex items-center gap-4 p-4 rounded-2xl">
+                <div class="w-14 h-14 rounded-xl bg-blue-600/25 border border-blue-400/35 flex flex-col items-center justify-center shrink-0">
+                    <span class="text-base font-bold text-white leading-none">29</span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-300 mt-1">JUN</span>
+                </div>
+                <div>
+                    <span class="block font-semibold text-white text-sm">Festa de Ṣàngó</span>
+                    <span class="block text-xs text-gray-400 mt-0.5">Toque festivo da Casa • 19h00</span>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="evento-card flex items-center gap-4 p-4 rounded-2xl">
+                <div class="w-14 h-14 rounded-xl bg-blue-600/25 border border-blue-400/35 flex flex-col items-center justify-center shrink-0">
+                    <span class="text-base font-bold text-white leading-none">08</span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-300 mt-1">DEZ</span>
+                </div>
+                <div>
+                    <span class="block font-semibold text-white text-sm">Festa de Ọ̀ṣun & Yemọja</span>
+                    <span class="block text-xs text-gray-400 mt-0.5">Encerramento do ano • 19h00</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Botão Voltar -->
+        <a href="index.html"
+           class="btn-voltar flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-2xl text-sm font-semibold text-blue-200 hover:text-white">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar para a página principal</span>
+        </a>
+
+        <footer class="mt-6 pt-4 border-t border-white/10 text-xs text-gray-500">
+            Ilé Àṣẹ Ọba Òkè Aró • Calendário Oficial
+        </footer>
+    </main>
+
+</body>
+</html>
